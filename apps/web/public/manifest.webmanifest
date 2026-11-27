@@ -1,0 +1,10 @@
+{
+  "name": "Gestão do Gabinete Parlamentar",
+  "short_name": "Gabinete",
+  "description": "Atendimento ao cidadão e acompanhamento de demandas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#176b5b",
+  "icons": []
+}

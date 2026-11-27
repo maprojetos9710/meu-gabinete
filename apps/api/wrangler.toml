@@ -1,0 +1,18 @@
+name = "gabinete-api"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+CORS_ORIGIN = "https://seu-projeto.pages.dev"
+
+# Configure os valores sensíveis com:
+# wrangler secret put SUPABASE_URL
+# wrangler secret put SUPABASE_ANON_KEY
+# wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+# wrangler secret put GOOGLE_CLIENT_ID
+# wrangler secret put GOOGLE_CLIENT_SECRET
+# wrangler secret put GOOGLE_REDIRECT_URI
+# wrangler secret put GOOGLE_OAUTH_STATE_SECRET
+# wrangler secret put GOOGLE_TOKEN_ENCRYPTION_KEY
+# wrangler secret put GEMINI_API_KEY
+# GEMINI_MODEL pode ser configurado em vars quando necessário; o padrão é gemini-2.5-flash.

@@ -1,0 +1,11 @@
+{
+  "name": "gabinete-gestao",
+  "private": true,
+  "packageManager": "pnpm@10.15.0",
+  "scripts": {
+    "dev": "pnpm --filter @gabinete/web dev",
+    "build": "pnpm --filter @gabinete/web build && pnpm --filter @gabinete/api build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  }
+}
